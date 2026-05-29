@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bella Vista | Authentic Italian Cuisine">
+    <title>Bella Vista | Authentic Italian Cuisine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>Bella Vista</h1>
+                    <span class="tagline">Authentic Italian Cuisine</span>
+                </div>
+                <div>
+                    <ul class="nav_links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Welcome to Bella Vista</h2>
+                <p>Experience the authentic taste of Italy in the heart of the city</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">View Menu</a>
+                    <a href="#contact" class="btn btn-secondary">Make Reservation</a>
+                </div>
+            </div>
+        </section>
+        <!-- ====================== Menu Section start ====================== -->
+        <section id="menu" class="menu">
+            <div class="container">
+                <h2 class="menu_title">Our Menu</h2>
+                <p class="menu_subtitle">Discover our carefully crafted dishes.</p>
+
+                <div class="menu_category">
+                    <h3>Appetizers</h3>
+
+                    <div class="menu_items">
+                        <div class="menu_item">
+                            <div class="menu_item_info">
+                                <h4>Bruschetta Italiana</h4>
+                                <p>Fresh tomatoes, basil and mozzarella on tomatoes.</p>
+                            </div>
+                            <span class="price">$19</span>
+                        </div>
+
+                        <div class="menu_item">
+                            <div class="menu_item_info">
+                                <h4>Bruschetta Italiana</h4>
+                                <p>Fresh tomatoes, basil and mozzarella on tomatoes.</p>
+                            </div>
+                            <span class="price">$19</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="about_title">About Bella Vista</h2>
+
+                <div class="about_content">
+                    <div class="about_text">
+                        <h3 class="about_sub_title">Our Story</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis facere quam dolorum.
+                            Accusantium maiores, omnis voluptatum rem dicta rerum numquam sint quia, ipsam maxime quis
+                            quod quibusdam similique itaque iste!</p>
+
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vero quibusdam, sequi ipsa maiores
+                            labore facilis?</p>
+
+                    </div>
+                    <div class="about_image">
+                        <img src="./images/aboutimage.avif" alt="our story image">
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+
+                <h2 class="contact_title">Contact Us</h2>
+
+                <div class="contact_content">
+                    <div class="contact_info">
+                        <h3>Get in Touch</h3>
+
+                        <div class="contact_item">
+                            <strong>Address:</strong>
+                            <p>123 Italian street, City Center, NY 10001</p>
+                        </div>
+                        <div class="contact_item">
+                            <strong>Phone:</strong>
+                            <p>(555) 123-4567</p>
+                        </div>
+                        <div class="contact_item">
+                            <strong>Email:</strong>
+                            <p>info@bellavista.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact_form">
+                        <h3>Make your reservation</h3>
+
+                        <form action="">
+
+
+                            <div class="form_group">
+                                <label for="name">Full Name</label>
+                                <input type="text" name="name" id="name" required>
+                            </div>
+                            <div class="form_group">
+                                <label for="email">Email</label>
+                                <input type="email" name="email" id="name" required>
+                            </div>
+                            <div class="form_group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" name="phone" id="phone" min="10">
+                            </div>
+                            <div class="form_group">
+                                <label for="date">Reservation Date</label>
+                                <input type="date" name="date" id="date" required>
+                            </div>
+
+                            <div class="form_group">
+                                <label for="time">Time</label>
+                                <select name="time" id="time">
+                                    <option value="">Select Time</option>
+                                    <option value="18:00">6:00 PM</option>
+                                    <option value="19:00">7:00 PM</option>
+                                    <option value="20:00">8:00 PM</option>
+                                    <option value="21:00">9:00 PM</option>
+                                    <option value="22:00">10:00 PM</option>
+                                </select>
+                            </div>
+                            <div class="form_group">
+                                <label for="guest">No of Guest</label>
+                                <select name="guest" id="guest">
+                                    <option value="">Select Guests</option>
+                                    <option value="18:00">1 Guest</option>
+                                    <option value="19:00">2 Guest</option>
+                                    <option value="20:00">3 Guest</option>
+                                    <option value="21:00">4 Guest</option>
+                                    <option value="22:00">5+ Guest</option>
+                                </select>
+                            </div>
+
+                            <div class="form_group">
+                                <label for="message">Special Request</label>
+                                <textarea name="messgae" id="message" rows="4"
+                                    placeholder="Any special Requests......"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Submit Reservation</button>
+
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer_content">
+                    <div class="footer_text">
+                        <h3>Bella Vista</h3>
+                        <p>Authentic Italian cuisine in the heart of the city. Experiece the taste of Italy with every bite.</p>
+                    </div>
+
+                    <div class="footer_text">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#menu">Menu</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer_text">
+                        <h4>Opening Hours</h4>
+                        <p>Monday - Thursday: 11:00 AM - 10:00 PM </p>
+                        <p>Friday - Saturday: 11:00 AM - 11:00 PM </p>
+                        <p>Sunday - Saturday: 12:00 PM - 09:00 PM </p>
+                    </div>
+
+                    <div class="footer_text">
+                        <h4>Follow Us</h4>
+                        <div class="footer_link">
+                            <a href="#">Facebook</a>
+                            <a href="#">Instagram</a>
+                            <a href="#">Twitter</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="footer_bottom">
+                    <p>@copy; Bella Vista Resturant. All rights reserved</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+</body>
+
+</html>
